@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:0, saudi channel Makkah
+http://m.live.net.sa:1935/live/quran/.m3u8
+#EXTINF:0, saudi channel madeenah
+http://m.live.net.sa:1935/live/sunnah/.m3u8
 #EXTINF:-1 tvg-id="AadvikTV" tvg-name-ta="டிவி" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1736158234_Aadvik%20logo%201_00000.png" tvg-region="Sambavarvadakarai" group-title="Music",Aadvik TV
 https://ipcloud.live/sachintv/aadviktv/index.m3u8
 #EXTINF:-1 tvg-id="KarthickTV" tvg-name-ta="கார்த்திக் டிவி" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1739547181_WhatsApp_Image_2025-02-14_at_8.50.29_PM__2_-removebg-preview.png" tvg-region="Tirunelveli" group-title="PLC",Karthick TV
