@@ -1,4 +1,100 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="895" tvg-name="Sun Music HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Sun_Music_HD.png" tvg-language="Tamil" tvg-type="Music" group-title="Tamil", Sun Music HD
+http://live.balajibroadband.com:3500/live/895.m3u8
+#EXTINF:-1 tvg-id="896" tvg-name="Sun TV HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Sun_TV_HD.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Sun TV HD
+http://live.balajibroadband.com:3500/live/896.m3u8
+#EXTINF:-1 tvg-id="368" tvg-name="Star Vijay HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Vijay_HD.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Star Vijay HD
+http://live.balajibroadband.com:3500/live/368.m3u8
+#EXTINF:-1 tvg-id="417" tvg-name="J Movies" tvg-logo="http://live.balajibroadband.com/jtvimage/J_Movies.png" tvg-language="Tamil" tvg-type="Movies" group-title="Tamil", J Movies
+http://live.balajibroadband.com:3500/live/417.m3u8
+#EXTINF:-1 tvg-id="418" tvg-name="Jaya Plus" tvg-logo="http://live.balajibroadband.com/jtvimage/Jaya_Plus.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", Jaya Plus
+http://live.balajibroadband.com:3500/live/418.m3u8
+#EXTINF:-1 tvg-id="419" tvg-name="Jaya TV HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Jaya_TV_HD.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Jaya TV HD
+http://live.balajibroadband.com:3500/live/419.m3u8
+#EXTINF:-1 tvg-id="420" tvg-name="Jaya Max" tvg-logo="http://live.balajibroadband.com/jtvimage/Jaya_Max.png" tvg-language="Tamil" tvg-type="Music" group-title="Tamil", Jaya Max
+http://live.balajibroadband.com:3500/live/420.m3u8
+#EXTINF:-1 tvg-id="429" tvg-name="Colors Tamil HD" tvg-logo="http://live.balajibroadband.com/jtvimage/ColorsTamilHD.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Colors Tamil HD
+http://live.balajibroadband.com:3500/live/429.m3u8
+#EXTINF:-1 tvg-id="636" tvg-name="Polimer News" tvg-logo="http://live.balajibroadband.com/jtvimage/Polimer_News.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", Polimer News
+http://live.balajibroadband.com:3500/live/636.m3u8
+#EXTINF:-1 tvg-id="676" tvg-name="Sun News" tvg-logo="http://live.balajibroadband.com/jtvimage/Sun_News.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", Sun News
+http://live.balajibroadband.com:3500/live/676.m3u8
+#EXTINF:-1 tvg-id="677" tvg-name="Puthiya Thalimurai" tvg-logo="http://live.balajibroadband.com/jtvimage/Puthiya_Thalimurai.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", Puthiya Thalimurai
+http://live.balajibroadband.com:3500/live/677.m3u8
+#EXTINF:-1 tvg-id="682" tvg-name="Sun Life" tvg-logo="http://live.balajibroadband.com/jtvimage/Sun_Life.png" tvg-language="Tamil" tvg-type="Movies" group-title="Tamil", Sun Life
+http://live.balajibroadband.com:3500/live/682.m3u8
+#EXTINF:-1 tvg-id="683" tvg-name="Raj Digital Plus" tvg-logo="http://live.balajibroadband.com/jtvimage/Raj_Digital_Plus.png" tvg-language="Tamil" tvg-type="Movies" group-title="Tamil", Raj Digital Plus
+http://live.balajibroadband.com:3500/live/683.m3u8
+#EXTINF:-1 tvg-id="707" tvg-name="Raj TV" tvg-logo="http://live.balajibroadband.com/jtvimage/Raj_TV.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Raj TV
+http://live.balajibroadband.com:3500/live/707.m3u8
+#EXTINF:-1 tvg-id="708" tvg-name="Makkal TV" tvg-logo="http://live.balajibroadband.com/jtvimage/Makkal_TV.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Makkal TV
+http://live.balajibroadband.com:3500/live/708.m3u8
+#EXTINF:-1 tvg-id="709" tvg-name="Adithya TV" tvg-logo="http://live.balajibroadband.com/jtvimage/Adithya_TV.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Adithya TV
+http://live.balajibroadband.com:3500/live/709.m3u8
+#EXTINF:-1 tvg-id="726" tvg-name="DD5 Podhigai" tvg-logo="http://live.balajibroadband.com/jtvimage/DD5_Podhigai.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", DD5 Podhigai
+http://live.balajibroadband.com:3500/live/726.m3u8
+#EXTINF:-1 tvg-id="727" tvg-name="Vasanth TV" tvg-logo="http://live.balajibroadband.com/jtvimage/Vasanth_TV.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Vasanth TV
+http://live.balajibroadband.com:3500/live/727.m3u8
+#EXTINF:-1 tvg-id="814" tvg-name="Travelxp Tamil" tvg-logo="http://live.balajibroadband.com/jtvimage/Travel_XP_Tamil.png" tvg-language="Tamil" tvg-type="Lifestyle" group-title="Tamil", Travelxp Tamil
+http://live.balajibroadband.com:3500/live/814.m3u8
+#EXTINF:-1 tvg-id="824" tvg-name="Puthu Yugam" tvg-logo="http://live.balajibroadband.com/jtvimage/Puthu_Yugam.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Puthu Yugam
+http://live.balajibroadband.com:3500/live/824.m3u8
+#EXTINF:-1 tvg-id="826" tvg-name="Malaimurasu Seithigal" tvg-logo="http://live.balajibroadband.com/jtvimage/Malai_Murasu.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", Malaimurasu Seithigal
+http://live.balajibroadband.com:3500/live/826.m3u8
+#EXTINF:-1 tvg-id="830" tvg-name="Thanthi TV" tvg-logo="http://live.balajibroadband.com/jtvimage/Thanthi_TV.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", Thanthi TV
+http://live.balajibroadband.com:3500/live/830.m3u8
+#EXTINF:-1 tvg-id="843" tvg-name="Madhimugam TV" tvg-logo="http://live.balajibroadband.com/jtvimage/Madhimugam_TV.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", Madhimugam TV
+http://live.balajibroadband.com:3500/live/843.m3u8
+#EXTINF:-1 tvg-id="873" tvg-name="Sony Yay Tamil" tvg-logo="http://live.balajibroadband.com/jtvimage/SonyYAYTam.png" tvg-language="Tamil" tvg-type="Kids" group-title="Tamil", Sony Yay Tamil
+http://live.balajibroadband.com:3500/live/873.m3u8
+#EXTINF:-1 tvg-id="970" tvg-name="Win TV" tvg-logo="http://live.balajibroadband.com/jtvimage/Win_TV.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", Win TV
+http://live.balajibroadband.com:3500/live/970.m3u8
+#EXTINF:-1 tvg-id="971" tvg-name="Vaanavil TV" tvg-logo="http://live.balajibroadband.com/jtvimage/Vaanavil_TV.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Vaanavil TV
+http://live.balajibroadband.com:3500/live/971.m3u8
+#EXTINF:-1 tvg-id="1209" tvg-name="Kalaignar TV" tvg-logo="http://live.balajibroadband.com/jtvimage/Kalaignar_TV.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Kalaignar TV
+http://live.balajibroadband.com:3500/live/1209.m3u8
+#EXTINF:-1 tvg-id="1210" tvg-name="Kalaignar Seithigal " tvg-logo="http://live.balajibroadband.com/jtvimage/Kalaignar_Seithigal_.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", Kalaignar Seithigal
+http://live.balajibroadband.com:3500/live/1210.m3u8
+#EXTINF:-1 tvg-id="1219" tvg-name="Animal Planet HD Tamil" tvg-logo="http://live.balajibroadband.com/jtvimage/AnimalPlanetHDTam.png" tvg-language="Tamil" tvg-type="Infotainment" group-title="Tamil", Animal Planet HD Tamil
+http://live.balajibroadband.com:3500/live/1219.m3u8
+#EXTINF:-1 tvg-id="1371" tvg-name="Colors Tamil" tvg-logo="http://live.balajibroadband.com/jtvimage/Colors_Tamil.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Colors Tamil
+http://live.balajibroadband.com:3500/live/1371.m3u8
+#EXTINF:-1 tvg-id="1515" tvg-name="News J" tvg-logo="http://live.balajibroadband.com/jtvimage/News_J.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", News J
+http://live.balajibroadband.com:3500/live/1515.m3u8
+#EXTINF:-1 tvg-id="1518" tvg-name="Moon TV" tvg-logo="http://live.balajibroadband.com/jtvimage/Moon_Tv.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Moon TV
+http://live.balajibroadband.com:3500/live/1518.m3u8
+#EXTINF:-1 tvg-id="2434" tvg-name="M Nadu" tvg-logo="http://live.balajibroadband.com/jtvimage/M_Nadu.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", M Nadu
+http://live.balajibroadband.com:3500/live/2434.m3u8
+#EXTINF:-1 tvg-id="2958" tvg-name="Tamilan Television" tvg-logo="http://live.balajibroadband.com/jtvimage/Tamilan_Television.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", Tamilan Television
+http://live.balajibroadband.com:3500/live/2958.m3u8
+#EXTINF:-1 tvg-id="3004" tvg-name="Velicham Tv" tvg-logo="http://live.balajibroadband.com/jtvimage/Velicham_Tv.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", Velicham Tv
+http://live.balajibroadband.com:3500/live/3004.m3u8
+#EXTINF:-1 tvg-id="3045" tvg-name="Tamil Janam" tvg-logo="http://live.balajibroadband.com/jtvimage/Janam_Tamil.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", Tamil Janam
+http://live.balajibroadband.com:3500/live/3045.m3u8
+#EXTINF:-1 tvg-id="3059" tvg-name="Thanthi One" tvg-logo="http://live.balajibroadband.com/jtvimage/Thanti_One.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Thanthi One
+http://live.balajibroadband.com:3500/live/3059.m3u8
+#EXTINF:-1 tvg-id="3266" tvg-name="Vijay Super HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Vijay_Super_HD.png" tvg-language="Tamil" tvg-type="Movies" group-title="Tamil", Vijay Super HD
+http://live.balajibroadband.com:3500/live/3266.m3u8
+#EXTINF:-1 tvg-id="3269" tvg-name="Vijay Takkar" tvg-logo="http://live.balajibroadband.com/jtvimage/Vijay_Takkar.png" tvg-language="Tamil" tvg-type="Movies" group-title="Tamil", Vijay Takkar
+http://live.balajibroadband.com:3500/live/3269.m3u8
+#EXTINF:-1 tvg-id="3409" tvg-name="Roja TV" tvg-logo="http://live.balajibroadband.com/jtvimage/rojatv.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Roja TV
+http://live.balajibroadband.com:3500/live/3409.m3u8
+#EXTINF:-1 tvg-id="3417" tvg-name="Roja Movies" tvg-logo="http://live.balajibroadband.com/jtvimage/rojamovies.png" tvg-language="Tamil" tvg-type="Movies" group-title="Tamil", Roja Movies
+http://live.balajibroadband.com:3500/live/3417.m3u8
+#EXTINF:-1 tvg-id="3430" tvg-name="Discovery Tamil" tvg-logo="http://live.balajibroadband.com/jtvimage/DiscoveryTam.png" tvg-language="Tamil" tvg-type="Infotainment" group-title="Tamil", Discovery Tamil
+http://live.balajibroadband.com:3500/live/3430.m3u8
+#EXTINF:-1 tvg-id="3445" tvg-name="Discovery HD Tamil" tvg-logo="http://live.balajibroadband.com/jtvimage/DiscoveryHDTam.png" tvg-language="Tamil" tvg-type="Infotainment" group-title="Tamil", Discovery HD Tamil
+http://live.balajibroadband.com:3500/live/3445.m3u8
+#EXTINF:-1 tvg-id="3450" tvg-name="Animal Planet Tamil" tvg-logo="http://live.balajibroadband.com/jtvimage/AnimalPlanetTam.png" tvg-language="Tamil" tvg-type="Infotainment" group-title="Tamil", Animal Planet Tamil
+http://live.balajibroadband.com:3500/live/3450.m3u8
+#EXTINF:-1 tvg-id="164" tvg-name="Travelxp HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Travel_XP_HD.png" tvg-language="English" tvg-type="Lifestyle" group-title="English", Travelxp HD
+http://live.balajibroadband.com:3500/live/164.m3u8
+#EXTINF:-1 tvg-id="557" tvg-name="Chutti TV" tvg-logo="http://live.balajibroadband.com/jtvimage/Chutti_TV.png" tvg-language="Tamil" tvg-type="Kids" group-title="Tamil", Chutti TV
+http://live.balajibroadband.com:3500/live/557.m3u8
+#EXTINF:-1 tvg-id="676" tvg-name="Sun News" tvg-logo="http://live.balajibroadband.com/jtvimage/Sun_News.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", Sun News
+http://live.balajibroadband.com:3500/live/676.m3u8
+#EXTINF:-1 tvg-id="673" tvg-name="News7 Tamil" tvg-logo="http://live.balajibroadband.com/jtvimage/News7_Tamil.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", News7 Tamil
+http://live.balajibroadband.com:3500/live/673.m3u8
 #EXTINF:-1, Channel 89820 sports
 http://tv.cloudcdn.me/live.ts?channelId=89820&uid=15531&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1, Channel 89826
