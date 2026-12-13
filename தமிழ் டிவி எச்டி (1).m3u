@@ -5,7 +5,7 @@ http://tv.cloudcdn.me/live.ts?channelId=89820&uid=15531&deviceMac=00:1A:79:31:34
 http://tv.cloudcdn.me/live.ts?channelId=89826&uid=15531&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1, Channel 89823 sun tv
 http://tv.cloudcdn.me/live.ts?channelId=89823&uid=15531&deviceMac=00:1A:79:31:34:0E
-#EXTINF:-1, Channel 89833
+#EXTINF:-1, Channel 89833 sun life
 http://tv.cloudcdn.me/live.ts?channelId=89833&uid=15531&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1, Channel 89821
 http://tv.cloudcdn.me/live.ts?channelId=89821&uid=15531&deviceMac=00:1A:79:31:34:0E
