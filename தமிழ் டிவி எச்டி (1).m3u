@@ -12,6 +12,8 @@ https://segment.yuppcdn.net/140622/isaiaruvi/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",Kalaignar Murasu (396p)
 #EXTGRP:Entertainment
 https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/murasu_nim_https/050522/murasu/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Channel 89823" group-title="Live TV",Channel 89823
+http://tv.cloudcdn.me/live.ts?channelId=89823&uid=15531&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1 group-title="Entertainment",Polimer TV (720p)
 #EXTGRP:Entertainment
 https://cdn.pishow.tv/ott/live/1241/master.m3u8
