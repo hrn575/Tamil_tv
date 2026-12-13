@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1, Channel 89820
+#EXTINF:-1, Channel 89820 sports
 http://tv.cloudcdn.me/live.ts?channelId=89820&uid=15531&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1, Channel 89826
 http://tv.cloudcdn.me/live.ts?channelId=89826&uid=15531&deviceMac=00:1A:79:31:34:0E
@@ -11,23 +11,23 @@ http://tv.cloudcdn.me/live.ts?channelId=89833&uid=15531&deviceMac=00:1A:79:31:34
 http://tv.cloudcdn.me/live.ts?channelId=89821&uid=15531&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1, Channel 89830
 http://tv.cloudcdn.me/live.ts?channelId=89830&uid=15531&deviceMac=00:1A:79:31:34:0E
-#EXTINF:-1, Channel 89824
+#EXTINF:-1, Channel 89824 ktv
 http://tv.cloudcdn.me/live.ts?channelId=89824&uid=15531&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1, Channel 89843
 http://tv.cloudcdn.me/live.ts?channelId=89843&uid=15531&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1, Channel 89837
 http://tv.cloudcdn.me/live.ts?channelId=89837&uid=15531&deviceMac=00:1A:79:31:34:0E
-#EXTINF:-1, Channel 89844
+#EXTINF:-1, Channel 89844 thanthi tv
 http://tv.cloudcdn.me/live.ts?channelId=89844&uid=15531&deviceMac=00:1A:79:31:34:0E
-#EXTINF:-1, Channel 89835
+#EXTINF:-1, Channel 89835 vasanth
 http://tv.cloudcdn.me/live.ts?channelId=89835&uid=15531&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1, Channel 89839
 http://tv.cloudcdn.me/live.ts?channelId=89839&uid=15531&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1, Channel 89847
 http://tv.cloudcdn.me/live.ts?channelId=89847&uid=15531&deviceMac=00:1A:79:31:34:0E
-#EXTINF:-1, Channel 89848
+#EXTINF:-1, Channel 89848 janam news
 http://tv.cloudcdn.me/live.ts?channelId=89848&uid=15531&deviceMac=00:1A:79:31:34:0E
-#EXTINF:-1, Channel 89842
+#EXTINF:-1, Channel 89842 history
 http://tv.cloudcdn.me/live.ts?channelId=89842&uid=15531&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1, Channel 89849
 http://tv.cloudcdn.me/live.ts?channelId=89849&uid=15531&deviceMac=00:1A:79:31:34:0E
@@ -37,13 +37,13 @@ http://tv.cloudcdn.me/live.ts?channelId=89850&uid=15531&deviceMac=00:1A:79:31:34
 http://tv.cloudcdn.me/live.ts?channelId=89836&uid=15531&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1, Channel 89865
 http://tv.cloudcdn.me/live.ts?channelId=89865&uid=15531&deviceMac=00:1A:79:31:34:0E
-#EXTINF:-1, Channel 89858
+#EXTINF:-1, Channel 89858 thala tv
 http://tv.cloudcdn.me/live.ts?channelId=89858&uid=15531&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1, Channel 89864
 http://tv.cloudcdn.me/live.ts?channelId=89864&uid=15531&deviceMac=00:1A:79:31:34:0E
-#EXTINF:-1, Channel 89861
+#EXTINF:-1, Channel 89861 sony vizha
 http://tv.cloudcdn.me/live.ts?channelId=89861&uid=15531&deviceMac=00:1A:79:31:34:0E
-#EXTINF:-1, Channel 89862
+#EXTINF:-1, Channel 89862 travel xp
 http://tv.cloudcdn.me/live.ts?channelId=89862&uid=15531&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1, Channel 89867
 http://tv.cloudcdn.me/live.ts?channelId=89867&uid=15531&deviceMac=00:1A:79:31:34:0E
@@ -59,11 +59,11 @@ http://tv.cloudcdn.me/live.ts?channelId=89869&uid=15531&deviceMac=00:1A:79:31:34
 http://tv.cloudcdn.me/live.ts?channelId=89841&uid=15531&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1, Channel 89871
 http://tv.cloudcdn.me/live.ts?channelId=89871&uid=15531&deviceMac=00:1A:79:31:34:0E
-#EXTINF:-1, Channel 89882
+#EXTINF:-1, Channel 89882 adhitya
 http://tv.cloudcdn.me/live.ts?channelId=89882&uid=15531&deviceMac=00:1A:79:31:34:0E
-#EXTINF:-1, Channel 89838
+#EXTINF:-1, Channel 89838 murasu
 http://tv.cloudcdn.me/live.ts?channelId=89838&uid=15531&deviceMac=00:1A:79:31:34:0E
-#EXTINF:-1, Channel 89880
+#EXTINF:-1, Channel 89880 kalai seithigal
 http://tv.cloudcdn.me/live.ts?channelId=89880&uid=15531&deviceMac=00:1A:79:31:34:0E
 #EXTINF:0, saudi channel Makkah
 http://m.live.net.sa:1935/live/quran/.m3u8
