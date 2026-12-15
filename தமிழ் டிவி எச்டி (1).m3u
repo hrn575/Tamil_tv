@@ -65,36 +65,6 @@ http://live.balajibroadband.com:3500/live/1515.m3u8
 http://live.balajibroadband.com:3500/live/1518.m3u8
 #EXTINF:-1 tvg-id="2434" tvg-name="M Nadu" tvg-logo="http://live.balajibroadband.com/jtvimage/M_Nadu.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", M Nadu
 http://live.balajibroadband.com:3500/live/2434.m3u8
-#EXTINF:-1 tvg-id="2958" tvg-name="Tamilan Television" tvg-logo="http://live.balajibroadband.com/jtvimage/Tamilan_Television.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", Tamilan Television
-http://live.balajibroadband.com:3500/live/2958.m3u8
-#EXTINF:-1 tvg-id="3004" tvg-name="Velicham Tv" tvg-logo="http://live.balajibroadband.com/jtvimage/Velicham_Tv.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", Velicham Tv
-http://live.balajibroadband.com:3500/live/3004.m3u8
-#EXTINF:-1 tvg-id="3045" tvg-name="Tamil Janam" tvg-logo="http://live.balajibroadband.com/jtvimage/Janam_Tamil.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", Tamil Janam
-http://live.balajibroadband.com:3500/live/3045.m3u8
-#EXTINF:-1 tvg-id="3059" tvg-name="Thanthi One" tvg-logo="http://live.balajibroadband.com/jtvimage/Thanti_One.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Thanthi One
-http://live.balajibroadband.com:3500/live/3059.m3u8
-#EXTINF:-1 tvg-id="3266" tvg-name="Vijay Super HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Vijay_Super_HD.png" tvg-language="Tamil" tvg-type="Movies" group-title="Tamil", Vijay Super HD
-http://live.balajibroadband.com:3500/live/3266.m3u8
-#EXTINF:-1 tvg-id="3269" tvg-name="Vijay Takkar" tvg-logo="http://live.balajibroadband.com/jtvimage/Vijay_Takkar.png" tvg-language="Tamil" tvg-type="Movies" group-title="Tamil", Vijay Takkar
-http://live.balajibroadband.com:3500/live/3269.m3u8
-#EXTINF:-1 tvg-id="3409" tvg-name="Roja TV" tvg-logo="http://live.balajibroadband.com/jtvimage/rojatv.png" tvg-language="Tamil" tvg-type="Entertainment" group-title="Tamil", Roja TV
-http://live.balajibroadband.com:3500/live/3409.m3u8
-#EXTINF:-1 tvg-id="3417" tvg-name="Roja Movies" tvg-logo="http://live.balajibroadband.com/jtvimage/rojamovies.png" tvg-language="Tamil" tvg-type="Movies" group-title="Tamil", Roja Movies
-http://live.balajibroadband.com:3500/live/3417.m3u8
-#EXTINF:-1 tvg-id="3430" tvg-name="Discovery Tamil" tvg-logo="http://live.balajibroadband.com/jtvimage/DiscoveryTam.png" tvg-language="Tamil" tvg-type="Infotainment" group-title="Tamil", Discovery Tamil
-http://live.balajibroadband.com:3500/live/3430.m3u8
-#EXTINF:-1 tvg-id="3445" tvg-name="Discovery HD Tamil" tvg-logo="http://live.balajibroadband.com/jtvimage/DiscoveryHDTam.png" tvg-language="Tamil" tvg-type="Infotainment" group-title="Tamil", Discovery HD Tamil
-http://live.balajibroadband.com:3500/live/3445.m3u8
-#EXTINF:-1 tvg-id="3450" tvg-name="Animal Planet Tamil" tvg-logo="http://live.balajibroadband.com/jtvimage/AnimalPlanetTam.png" tvg-language="Tamil" tvg-type="Infotainment" group-title="Tamil", Animal Planet Tamil
-http://live.balajibroadband.com:3500/live/3450.m3u8
-#EXTINF:-1 tvg-id="164" tvg-name="Travelxp HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Travel_XP_HD.png" tvg-language="English" tvg-type="Lifestyle" group-title="English", Travelxp HD
-http://live.balajibroadband.com:3500/live/164.m3u8
-#EXTINF:-1 tvg-id="557" tvg-name="Chutti TV" tvg-logo="http://live.balajibroadband.com/jtvimage/Chutti_TV.png" tvg-language="Tamil" tvg-type="Kids" group-title="Tamil", Chutti TV
-http://live.balajibroadband.com:3500/live/557.m3u8
-#EXTINF:-1 tvg-id="676" tvg-name="Sun News" tvg-logo="http://live.balajibroadband.com/jtvimage/Sun_News.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", Sun News
-http://live.balajibroadband.com:3500/live/676.m3u8
-#EXTINF:-1 tvg-id="673" tvg-name="News7 Tamil" tvg-logo="http://live.balajibroadband.com/jtvimage/News7_Tamil.png" tvg-language="Tamil" tvg-type="News" group-title="Tamil", News7 Tamil
-http://live.balajibroadband.com:3500/live/673.m3u8
 #EXTINF:-1, Channel 89820 sports
 http://tv.cloudcdn.me/live.ts?channelId=89820&uid=15531&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1, Channel 89826
